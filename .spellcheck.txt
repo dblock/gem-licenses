@@ -6,6 +6,7 @@ config
 CSV
 dabooze
 dblock
+Dependabot
 Doubrovkine
 edennis
 exe
@@ -35,6 +36,7 @@ RuboCop
 rubocop
 RubyGems
 rubygems
+SHAs
 TODO
 txt
 unparseable
